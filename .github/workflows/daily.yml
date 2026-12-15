@@ -1,0 +1,31 @@
+name: daily
+
+on:
+  schedule:
+    - cron: "0 1 * * *"  # 08:00 เวลาไทย (cron ของ GitHub ใช้เวลา UTC)
+  workflow_dispatch:      # กดรันเองได้จากแท็บ Actions
+
+permissions:
+  contents: write  # ต้องมีสิทธิ์นี้ถึงจะ push README กลับเข้า repo ได้
+
+concurrency: daily  # กันไม่ให้สองรอบรันพร้อมกันแล้ว push ชนกัน
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker build -t tracker .
+      # mount repo เข้าไปใน container เพื่อให้ jobs.db กับ README.md ที่เขียนใหม่กลับมาอยู่ใน repo
+      - run: docker run --rm -v "$PWD:/app" tracker
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md jobs.db
+          if git diff --cached --quiet; then
+            echo "ไม่มีอะไรเปลี่ยน"
+          else
+            git commit -m "Daily update $(date -u +%F)"
+            git push
+          fi

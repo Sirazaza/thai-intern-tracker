@@ -1,0 +1,14 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      # test ใน image เดียวกับที่ใช้รันจริง: ถ้า test ผ่านที่นี่ ตอนรันจริงก็ใช้สภาพแวดล้อมเดียวกัน
+      - run: docker build -t tracker .
+      - run: docker run --rm tracker python -m pytest -q

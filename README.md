@@ -8,10 +8,21 @@ pip install -r requirements.txt
 python -m tracker
 ```
 
+หรือรันผ่าน Docker (ไม่ต้องติดตั้ง Python):
+
+```
+docker build -t tracker .
+docker run --rm -v "$PWD:/app" tracker                      # ดึงข้อมูลแล้วอัปเดต README
+docker run --rm tracker python -m pytest -q                 # รัน test
+```
+
+GitHub Actions รันให้อัตโนมัติทุกวันตอน 08:00 เวลาไทย ([`daily.yml`](.github/workflows/daily.yml))
+และรัน test ทุกครั้งที่ push ([`ci.yml`](.github/workflows/ci.yml))
+
 ## ประกาศฝึกงาน
 
 <!-- jobs:start -->
-อัปเดต 2026-12-15 · ติดตาม 66 บริษัท · ประกาศในไทย 841 ตำแหน่ง · ฝึกงาน 158 ตำแหน่ง
+อัปเดต 2026-12-15 · ติดตาม 65 บริษัท · ประกาศในไทย 851 ตำแหน่ง · ฝึกงาน 162 ตำแหน่ง
 
 | บริษัท | ตำแหน่ง | สถานที่ | เจอครั้งแรก |
 |---|---|---|---|
@@ -141,6 +152,8 @@ python -m tracker
 | Bosch | [Internship 2027, Engineering in Manufacturing and Project Management, Power Solutions (HmjP/MOE3.2)](https://jobs.smartrecruiters.com/BoschGroup/744000164511266) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Health, Safety and Environmental, Power Solutions (HmjP/HSE)](https://jobs.smartrecruiters.com/BoschGroup/744000165931358) | Ta-Sit, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Human Resouces and Internship Management, Power Solutions (HmjP/HRL)](https://jobs.smartrecruiters.com/BoschGroup/744000156222849) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
+| Bosch | [Internship 2027, Human Resources - Expat Management (C/PJ-HRSTH)](https://jobs.smartrecruiters.com/BoschGroup/744000167092178) | Khet Khlong Toei, Thailand | 2026-12-15 |
+| Bosch | [Internship 2027, Human Resources - Internship & Expat Management (C/PJ-HRSTH)](https://jobs.smartrecruiters.com/BoschGroup/744000167091903) | Khet Khlong Toei, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Manufacturing Digitalization (AmaP/TEF-MFD)](https://jobs.smartrecruiters.com/BoschGroup/744000166376901) | Amata City Rayong Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Manufacturing Project, Engineering in Manufacturing, Power Solution (HmjP/PJM1)](https://jobs.smartrecruiters.com/BoschGroup/744000166377628) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Marketing (DCEA/MKT)](https://jobs.smartrecruiters.com/BoschGroup/744000165929561) | Amata City Rayong Industrial Estate, Thailand | 2026-12-15 |
@@ -148,7 +161,9 @@ python -m tracker
 | Bosch | [Internship 2027, PS-GH/ENG5-TH Fuel and Chemical R&D Engineering Laboratory ](https://jobs.smartrecruiters.com/BoschGroup/744000166377738) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Payroll Administration, Power Solutions (HmjP/HRL)](https://jobs.smartrecruiters.com/BoschGroup/744000154936021) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Purchasing - Internship Purchasing Project Management for Plastic Injection (M/PPS-CC)](https://jobs.smartrecruiters.com/BoschGroup/744000165701575) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
+| Bosch | [Internship 2027, R&D Engineering Design, Power Solutions (PS-GH/ENG1-TH)](https://jobs.smartrecruiters.com/BoschGroup/744000167091830) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, R&D Engineering Material Laboratory, Power Solutions (PS-GH/ENG2-TH)](https://jobs.smartrecruiters.com/BoschGroup/744000144682388) | Rayong, Thailand | 2026-12-15 |
+| Bosch | [Internship 2027, RBTH, Facility Management](https://jobs.smartrecruiters.com/BoschGroup/744000167092098) | Klong Toei, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Sales Department, Power Solutions (PS/SAZ)](https://jobs.smartrecruiters.com/BoschGroup/744000166377928) | Klong Toei, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Test Engineering (VM/EMH4-TH)](https://jobs.smartrecruiters.com/BoschGroup/744000166207639) | Amata city Rayong Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Value Stream Quality Management (AmaP/QMM1)](https://jobs.smartrecruiters.com/BoschGroup/744000162073604) | Amata City Rayong Industrial Estate, Thailand | 2026-12-15 |
