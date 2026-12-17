@@ -70,6 +70,14 @@
 - IntegrationWorks บน Breezy ตอบ 404 เลยลบออกจากรายชื่อ
 - บางบริษัทยังไม่มีประกาศในไทยตอนนี้ (เช่น MAQE, ShopBack) แต่เก็บไว้ในรายชื่อ เพราะเคยประกาศในไทยมาก่อน
 
+## 2026-12-17: ถอด Workday ออก 8 บริษัท
+
+PwC, LSEG, Chevron, Kyndryl, MKS Instruments, AIS, Amex GBT และ Trend Micro ตอบ 429 ตั้งแต่ขอ `robots.txt`
+ทั้งจากเครื่อง local และจาก GitHub Actions (IP คนละตัว) และ Amex GBT กับ Trend Micro สลับกันได้บ้างไม่ได้บ้าง
+สรุปว่า Workday กันการอ่านอัตโนมัติไว้ ตามกติกา "ถ้าห้ามก็ข้ามไป" จึงถอดออก
+เหลือ NXP ตัวเดียว เพราะใช้โดเมน `nxp.myworkdayjobs.com` ที่ยังตอบปกติ ถ้าพังเมื่อไหร่ก็ถอดออกเหมือนกัน
+หลังถอดเหลือ **57 บริษัท**
+
 ## หมายเหตุ
 
 - **API ทางการ** หมายถึงผู้ให้บริการ ATS ทำเอกสารให้ใช้เปิดเผย (Greenhouse Job Board API, Lever Postings API, SmartRecruiters Posting API)
