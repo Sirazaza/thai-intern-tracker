@@ -22,7 +22,7 @@ GitHub Actions รันให้อัตโนมัติทุกวัน�
 ## ประกาศฝึกงาน
 
 <!-- jobs:start -->
-อัปเดต 2026-12-21 · ติดตาม 57 บริษัท · ประกาศในไทย 789 ตำแหน่ง · ฝึกงาน 121 ตำแหน่ง
+อัปเดต 2026-12-22 · ติดตาม 57 บริษัท · ประกาศในไทย 792 ตำแหน่ง · ฝึกงาน 121 ตำแหน่ง
 
 | บริษัท | ตำแหน่ง | สถานที่ | เจอครั้งแรก |
 |---|---|---|---|
@@ -43,7 +43,6 @@ GitHub Actions รันให้อัตโนมัติทุกวัน�
 | Agoda | [[Summer Internship 2027] CEG Project Management Intern, Technical (Bangkok Based)](https://job-boards.greenhouse.io/agoda/jobs/8335898) | Bangkok | 2026-12-15 |
 | Agoda | [[Summer Internship 2027] Corporate Strategy Intern](https://job-boards.greenhouse.io/agoda/jobs/8329779) | Bangkok, Thailand | 2026-12-15 |
 | Agoda | [[Summer Internship 2027] Data Platform Intern, Devops](https://job-boards.greenhouse.io/agoda/jobs/8335927) | Bangkok based | 2026-12-15 |
-| Agoda | [[Summer Internship 2027] Finance Intern, Marketing Procurement (Bangkok Based)](https://job-boards.greenhouse.io/agoda/jobs/8335901) | Bangkok, Thailand | 2026-12-15 |
 | Agoda | [[Summer Internship 2027] Full-stack Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335922) | Bangkok based | 2026-12-15 |
 | Agoda | [[Summer Internship 2027] Infrastructure Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8358261) | Bangkok | 2026-12-15 |
 | Agoda | [[Summer Internship 2027] Legal Intern, Employment & Corporate Governance (Bangkok Based)](https://job-boards.greenhouse.io/agoda/jobs/8355617) | Bangkok, Thailand | 2026-12-15 |
@@ -140,6 +139,7 @@ GitHub Actions รันให้อัตโนมัติทุกวัน�
 | CloudCommerce | [Software Tester Intern](https://cloudcommerce.breezy.hr/p/d53527ec31b8-software-tester-intern) | Bangkok, Thailand | 2026-12-15 |
 | CloudCommerce | [Video Editor Intern](https://cloudcommerce.breezy.hr/p/d465584bd786-video-editor-intern) | Bangkok, Thailand | 2026-12-15 |
 | CloudCommerce | [Warehouse Intern](https://cloudcommerce.breezy.hr/p/7d0d2d4ac758-warehouse-intern) | Nonthaburi, Thailand | 2026-12-15 |
+| Coda Payments | [Payments Data and Automation Intern](https://jobs.lever.co/Coda/e5c25039-1431-4d35-834d-1610f8b071fb) | Bangkok, Thailand; Bangkok, Thailand | 2026-12-22 |
 | Finnomena | [Strategy Intern](https://finnomena.bamboohr.com/careers/255) | Pathum Wan, Bangkok | 2026-12-15 |
 | LEARN Corporation | [Content Marketing Intern](https://learn-corporation.breezy.hr/p/aa780d185e05-content-marketing-intern) | Bangkok, Thailand | 2026-12-15 |
 | LEARN Corporation | [Social Media & Content Intern](https://learn-corporation.breezy.hr/p/f90e2bb280f1-social-media-content-intern) | Bangkok, Thailand | 2026-12-15 |
