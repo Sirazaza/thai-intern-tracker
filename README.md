@@ -22,7 +22,7 @@ GitHub Actions รันให้อัตโนมัติทุกวัน�
 ## ประกาศฝึกงาน
 
 <!-- jobs:start -->
-อัปเดต 2026-12-23 · ติดตาม 57 บริษัท · ประกาศในไทย 788 ตำแหน่ง · ฝึกงาน 119 ตำแหน่ง
+อัปเดต 2026-12-24 · ติดตาม 57 บริษัท · ประกาศในไทย 790 ตำแหน่ง · ฝึกงาน 118 ตำแหน่ง
 
 | บริษัท | ตำแหน่ง | สถานที่ | เจอครั้งแรก |
 |---|---|---|---|
@@ -80,7 +80,6 @@ GitHub Actions รันให้อัตโนมัติทุกวัน�
 | Bosch | [Internship 2026, Human Resources, (Payroll)](https://jobs.smartrecruiters.com/BoschGroup/744000144437169) | Amata City Rayong Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2026, Industrial Engineering, Power Solutions (HmjP/TEF61)](https://jobs.smartrecruiters.com/BoschGroup/744000113981536) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2026, Logistic Packaging Engineer (RBTY/LOM)](https://jobs.smartrecruiters.com/BoschGroup/744000108953514) | Amata City Rayong Industrial Estate, Thailand | 2026-12-15 |
-| Bosch | [Internship 2026, Logistic Quality (RBTY/LOG)](https://jobs.smartrecruiters.com/BoschGroup/744000108951112) | Amata City Rayong Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2026, Logistics Digitalization, Power Solutions (HmjP/LOI)](https://jobs.smartrecruiters.com/BoschGroup/744000103638354) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2026, Logistics planning, Power Solutions (M/LOP3-EA)](https://jobs.smartrecruiters.com/BoschGroup/744000101793142) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2026, M/PQT2-AZ, Purchasing Quality](https://jobs.smartrecruiters.com/BoschGroup/744000102005504) | Klong Toei, Thailand | 2026-12-15 |
