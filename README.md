@@ -22,7 +22,7 @@ GitHub Actions รันให้อัตโนมัติทุกวัน�
 ## ประกาศฝึกงาน
 
 <!-- jobs:start -->
-อัปเดต 2026-12-25 · ติดตาม 57 บริษัท · ประกาศในไทย 789 ตำแหน่ง · ฝึกงาน 118 ตำแหน่ง
+อัปเดต 2026-12-26 · ติดตาม 57 บริษัท · ประกาศในไทย 791 ตำแหน่ง · ฝึกงาน 119 ตำแหน่ง
 
 | บริษัท | ตำแหน่ง | สถานที่ | เจอครั้งแรก |
 |---|---|---|---|
@@ -114,6 +114,7 @@ GitHub Actions รันให้อัตโนมัติทุกวัน�
 | Bosch | [Internship 2027, Manufacturing Project, Engineering in Manufacturing, Power Solution (HmjP/PJM1)](https://jobs.smartrecruiters.com/BoschGroup/744000166377628) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Marketing (DCEA/MKT)](https://jobs.smartrecruiters.com/BoschGroup/744000165929561) | Amata City Rayong Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Marketing Communication & E-commerce, Mobility Aftermarket Division](https://jobs.smartrecruiters.com/BoschGroup/744000157965990) | Klong Toei, Thailand | 2026-12-15 |
+| Bosch | [Internship 2027, Mobility Aftermarket, Customer Supply Chain Services (MA/SLC3-EA)](https://jobs.smartrecruiters.com/BoschGroup/744000168971898) | Khet Khlong Toei, Thailand | 2026-12-26 |
 | Bosch | [Internship 2027, PS-GH/ENG5-TH Fuel and Chemical R&D Engineering Laboratory ](https://jobs.smartrecruiters.com/BoschGroup/744000166377738) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Payroll Administration, Power Solutions (HmjP/HRL)](https://jobs.smartrecruiters.com/BoschGroup/744000154936021) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
 | Bosch | [Internship 2027, Purchasing - Internship Purchasing Project Management for Plastic Injection (M/PPS-CC)](https://jobs.smartrecruiters.com/BoschGroup/744000165701575) | Hemaraj Eastern Seaboard Industrial Estate, Thailand | 2026-12-15 |
