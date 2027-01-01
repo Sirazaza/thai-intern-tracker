@@ -22,7 +22,7 @@ GitHub Actions รันให้อัตโนมัติทุกวัน�
 ## ประกาศฝึกงาน
 
 <!-- jobs:start -->
-อัปเดต 2026-12-31 · ติดตาม 57 บริษัท · ประกาศในไทย 784 ตำแหน่ง · ฝึกงาน 120 ตำแหน่ง
+อัปเดต 2027-01-01 · ติดตาม 57 บริษัท · ประกาศในไทย 783 ตำแหน่ง · ฝึกงาน 119 ตำแหน่ง
 
 | บริษัท | ตำแหน่ง | สถานที่ | เจอครั้งแรก |
 |---|---|---|---|
@@ -142,7 +142,6 @@ GitHub Actions รันให้อัตโนมัติทุกวัน�
 | Coda Payments | [Payments Data and Automation Intern](https://jobs.lever.co/Coda/e5c25039-1431-4d35-834d-1610f8b071fb) | Bangkok, Thailand; Bangkok, Thailand | 2026-12-22 |
 | Finnomena | [Strategy Intern](https://finnomena.bamboohr.com/careers/255) | Pathum Wan, Bangkok | 2026-12-15 |
 | LEARN Corporation | [Talent Acquisition Intern](https://learn-corporation.breezy.hr/p/b9d5ea9f89e5-talent-acquisition-intern) | Phayathai Road,  Wangmai, Pathumwan,, Thailand | 2026-12-30 |
-| Lalamove | [Global Trainee Program 2027 (Hong Kong based)](https://jobs.lever.co/lalamove/275b05b9-ffc1-4e5f-8618-0f59c06b2dfc) | Bangkok; Bangkok | 2026-12-15 |
 | Sertis | [Data Scientist Intern](https://job-boards.greenhouse.io/sertis/jobs/8843973002) | Bangkok, Bangkok Metropolis, Thailand | 2026-12-15 |
 | Sertis | [Human Resources Partner Intern](https://job-boards.greenhouse.io/sertis/jobs/8918744002) | Bangkok, Bangkok Metropolis, Thailand | 2026-12-15 |
 | Sertis | [Software Engineer Intern](https://job-boards.greenhouse.io/sertis/jobs/8970273002) | Bangkok, Bangkok Metropolis, Thailand | 2026-12-15 |
